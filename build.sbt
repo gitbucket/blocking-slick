@@ -11,7 +11,7 @@ libraryDependencies ++= Seq(
   "org.testcontainers" % "testcontainers-mysql" % "2.0.5" % "test",
   "com.mysql" % "mysql-connector-j" % "26.10.0" % "test",
   "org.scalatest" %% "scalatest-funsuite" % "3.2.20" % "test",
-  "com.h2database" % "h2" % "2.5.252" % "test",
+  "com.h2database" % "h2" % "2.6.260" % "test",
   "ch.qos.logback" % "logback-classic" % "1.6.10" % "test"
 )
 
